@@ -68,6 +68,7 @@ permalink: /teaching/verse2026
 * [Акцентуация: ru_accent_poet](https://pypi.org/project/ru-accent-poet/)
 * [Accenter created by Alexey Polyakov](https://github.com/sStress/Accenter/tree/master)
 * [Python library for word stress detection](https://github.com/IlyaGusev/russ)
+* [ML-based tool for detecting rhythm and meter in Russian poetry](https://github.com/esbudylin/velimir)
 
 ## Литература к курсу
 
