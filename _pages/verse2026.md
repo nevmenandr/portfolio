@@ -55,6 +55,19 @@ permalink: /teaching/verse2026
 
 Проекты
 
+## Источники текстов
+
+* [Корпус русских элегий 1815—1835 гг.](https://dataverse.pushdom.ru/dataset.xhtml?persistentId=doi:10.31860/openlit-2019.11-C001)
+* [Поэтический корпус русского языка](https://github.com/IlyaGusev/PoetryCorpus)
+* [Корпус стихотворений А. С. Пушкина](https://dataverse.pushdom.ru/dataset.xhtml?persistentId=doi:10.31860/openlit-2023.8-C005)
+* [Поэтические размеры в RSD](https://github.com/nevmenandr/RSD/tree/main/verse/meters)
+
+## Инструменты разметки
+
+* [RhymeTagger](https://github.com/versotym/rhymetagger)
+* [Акцентуация: ru_accent_poet](https://pypi.org/project/ru-accent-poet/)
+* [Accenter created by Alexey Polyakov](https://github.com/sStress/Accenter/tree/master)
+* [Python library for word stress detection](https://github.com/IlyaGusev/russ)
 
 ## Литература к курсу
 
