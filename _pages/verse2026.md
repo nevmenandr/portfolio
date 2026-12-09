@@ -40,7 +40,7 @@ permalink: /teaching/verse2026
 
 ### 9.12.
 
-*Лекция:* Машинное обучение и стих. [Презентация](https://nevmenandr.github.io/portfolio/assets/pdf/verse-2026-8.pdf).
+*Лекция:* Машинное обучение и стих. [Презентация](https://nevmenandr.github.io/portfolio/assets/pdf/verse-2026-12-8.pdf).
 
 *Семинар:* Цифровые инструменты стиховедческой разметки.
 
