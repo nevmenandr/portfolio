@@ -70,6 +70,10 @@ permalink: /teaching/verse2026
 * [Python library for word stress detection](https://github.com/IlyaGusev/russ)
 * [ML-based tool for detecting rhythm and meter in Russian poetry](https://github.com/esbudylin/velimir)
 
+## Проекты
+
+* [Пример минимального исследования](https://nevmenandr.github.io/portfolio/assets/pdf/POS-meters1800.pdf)
+
 ## Литература к курсу
 
 1. Гаспаров М. Л. [Очерк истории европейского стиха](https://cpcl.info/text/gasparov_ocherk-istorii-evropeyskogo-stiha_2003/$p0/) / Междунар. ассоц. творч. интеллигенции «Мир культуры» [Федер. прогр. книгоизд. России]. — 2-е изд. (доп.). — М. : Фортуна Лимитед, 2003. — 270, [1] с. — Библиогр.: с. 251—259. — Предм. указ.: с. 260—262. — Имен. указ.: с. 263—268.
