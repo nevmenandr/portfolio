@@ -61,6 +61,9 @@ permalink: /teaching/verse2026
 * [Поэтический корпус русского языка](https://github.com/IlyaGusev/PoetryCorpus)
 * [Корпус стихотворений А. С. Пушкина](https://dataverse.pushdom.ru/dataset.xhtml?persistentId=doi:10.31860/openlit-2023.8-C005)
 * [Поэтические размеры в RSD](https://github.com/nevmenandr/RSD/tree/main/verse/meters)
+* [19 000 Russian poems](https://www.kaggle.com/datasets/grafstor/19-000-russian-poems)
+* [PoeTree. Corpora](https://poetree.org/corpora)
+* [IlyaGusev stihi_ru](https://huggingface.co/datasets/IlyaGusev/stihi_ru)
 
 ## Инструменты разметки
 
@@ -69,6 +72,10 @@ permalink: /teaching/verse2026
 * [Accenter created by Alexey Polyakov](https://github.com/sStress/Accenter/tree/master)
 * [Python library for word stress detection](https://github.com/IlyaGusev/russ)
 * [ML-based tool for detecting rhythm and meter in Russian poetry](https://github.com/esbudylin/velimir)
+* [UD_Russian-Poetry](https://github.com/UniversalDependencies/UD_Russian-Poetry)
+* [Russian Texts Statistics](https://pypi.org/project/ruts/)
+* [Silero Stress](https://github.com/snakers4/silero-stress)
+
 
 ## Проекты
 
