@@ -133,7 +133,12 @@ permalink: /teaching/verse2026
 - Для автоматической разметки можно использовать библиотеки Python (`pymorphy2` для морфологии, указанные на странице курса библиотеки для стиховедения).
 - Статистику можно считать в Excel, Google Sheets, R или Python.
 
-* [Пример минимального исследования](https://nevmenandr.github.io/portfolio/assets/pdf/POS-meters1800.pdf)
+#### Примеры проектов
+
+* [Пример минимального исследования](https://nevmenandr.github.io/portfolio/assets/pdf/students/POS-meters1800.pdf)
+* [Стихотворный метр и лексические архаизмы](https://nevmenandr.github.io/portfolio/assets/pdf/students/arch.pdf)
+* [Лингвистика Аф3](https://nevmenandr.github.io/portfolio/assets/pdf/students/af3.pdf)
+* [Почему«тучка золотая»?](https://nevmenandr.github.io/portfolio/assets/pdf/students/poetryrhyme.pdf)
 
 ## Литература к курсу
 
