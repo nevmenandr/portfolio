@@ -139,6 +139,7 @@ permalink: /teaching/verse2026
 * [Стихотворный метр и лексические архаизмы](https://nevmenandr.github.io/portfolio/assets/pdf/students/arch.pdf)
 * [Лингвистика Аф3](https://nevmenandr.github.io/portfolio/assets/pdf/students/af3.pdf)
 * [Почему«тучка золотая»?](https://nevmenandr.github.io/portfolio/assets/pdf/students/poetryrhyme.pdf)
+* [Ямб и хорей в поэзии XIX века: влияют ли они на часть речи в конце строки?](https://nevmenandr.github.io/portfolio/assets/pdf/students/iambus.pdf)
 
 ## Литература к курсу
 
